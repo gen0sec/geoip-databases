@@ -1,0 +1,1 @@
+8e92a4612cad88145f12df6ead327e91244b1ce36fcf041f82f464ff4ead6e10  GeoLite2-Country.mmdb
