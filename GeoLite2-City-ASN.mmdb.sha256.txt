@@ -1,0 +1,1 @@
+9e49da6686c552eb9e6607875863bba73b53421a91a1c54a65aaabe40a46e78b  GeoLite2-City-ASN.mmdb

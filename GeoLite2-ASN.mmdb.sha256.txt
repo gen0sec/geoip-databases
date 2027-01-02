@@ -1,0 +1,1 @@
+c219ad8052b0e3696a7a8c3bc7521cb1739dffb284e762ea5c8cdc3523bb141d  GeoLite2-ASN.mmdb
